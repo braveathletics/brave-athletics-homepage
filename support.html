@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サポート | BRAVE ATHLETICS</title>
+<meta name="description" content="BRAVE ONLINE（アプリ）のサポートページです。お問い合わせはLINE公式アカウント、またはメールで受け付けています。">
+<style>
+:root{
+  --lime:#c8ff24;
+  --lime-dim:#9dc41a;
+  --ink:#070908;
+  --panel:#0c0f0c;
+  --line:#ffffff22;
+  --line-soft:#ffffff14;
+  --text:#f4f7ee;
+  --muted:#a7b1a2;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:dark;
+  font-family:Arial,"Helvetica Neue","Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);line-height:1.9;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1360px,90%);margin-inline:auto}
+.col{width:min(880px,100%);margin-inline:auto}
+
+/* ---------- header ---------- */
+header{border-bottom:1px solid var(--line-soft);background:#070908d9}
+.header-in{width:min(1360px,90%);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.wordmark{font-weight:900;font-style:italic;letter-spacing:.06em;font-size:17px;text-decoration:none;line-height:1;white-space:nowrap}
+.wordmark .lime{color:var(--lime)}
+.toplink{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:var(--muted);text-decoration:none}
+.toplink:hover{color:var(--lime)}
+
+/* ---------- main ---------- */
+main{padding:72px 0 30px}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--lime);font-family:var(--mono);font-size:10px;letter-spacing:3px;font-weight:700;margin-bottom:22px}
+.kicker::after{content:"";flex:1;height:1px;background:var(--line-soft)}
+h1{font-size:clamp(27px,3.4vw,44px);font-weight:900;line-height:1.55;letter-spacing:-.02em;margin:0 0 18px}
+.lead{color:var(--muted);font-size:15.5px;margin:0 0 54px}
+h2{font-size:19px;font-weight:900;letter-spacing:.02em;margin:0 0 20px;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:22px;height:2px;background:var(--lime)}
+section{margin-bottom:56px}
+
+/* ---------- contact cards ---------- */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+.card{border:1px solid var(--line-soft);background:var(--panel);padding:26px 26px 28px}
+.card .tag{font-family:var(--mono);font-size:10px;letter-spacing:3px;color:var(--lime);font-weight:700;margin-bottom:12px}
+.card .name{font-size:17px;font-weight:900;margin-bottom:6px}
+.card .desc{color:var(--muted);font-size:13.5px;line-height:1.8;margin:0 0 20px}
+.cta-btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#0a0f06;font-weight:800;font-size:12px;letter-spacing:1px;padding:10px 20px;transform:skewX(-10deg);white-space:nowrap;text-decoration:none}
+.cta-btn span{transform:skewX(10deg)}
+.mail-addr{font-family:var(--mono);font-size:14px;letter-spacing:.5px;word-break:break-all}
+
+/* ---------- guide list ---------- */
+.guide{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-soft)}
+.guide li{border-bottom:1px solid var(--line-soft);padding:20px 2px;display:grid;grid-template-columns:170px 1fr;gap:8px 22px}
+@media (max-width:640px){.guide li{grid-template-columns:1fr}}
+.guide .g-title{font-weight:900;font-size:14.5px}
+.guide .g-title::before{content:"— ";color:var(--lime)}
+.guide p{margin:0;color:var(--muted);font-size:14px}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line-soft);padding:56px 0 30px;margin-top:20px}
+.footer-in{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between}
+.operator{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:var(--muted)}
+.operator b{color:var(--text);font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="wordmark" href="/" aria-label="BRAVE ATHLETICS トップ">BRAVE <span class="lime">ATHLETICS</span></a>
+    <a class="toplink" href="/">← TOP</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="col">
+      <div class="kicker">SUPPORT — お問い合わせ</div>
+      <h1>サポート</h1>
+      <p class="lead">このページは、BRAVE ONLINE（アプリ）のサポートページです。<br>アプリの使い方やログインについてのご質問、お申し込み・ご契約に関するご相談は、下記よりお問い合わせください。</p>
+
+      <section>
+        <h2>お問い合わせ先</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="tag">LINE</div>
+            <div class="name">LINE公式アカウント</div>
+            <p class="desc">アカウント：@028gbcgx<br>ご質問・ご相談は、LINEのトークからお気軽にどうぞ。</p>
+            <a class="cta-btn" href="https://lin.ee/VppQ9W0" target="_blank" rel="noopener"><span>LINEで問い合わせる →</span></a>
+          </div>
+          <div class="card">
+            <div class="tag">EMAIL</div>
+            <div class="name">メール</div>
+            <p class="desc">メールでのお問い合わせはこちらへお願いします。</p>
+            <a class="mail-addr" href="mailto:BraveAthletics@muse.ai">BraveAthletics@muse.ai</a>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>ご案内</h2>
+        <ul class="guide">
+          <li>
+            <div class="g-title">ログインについて</div>
+            <p>アプリは契約者専用で、アカウントはコーチからの招待制です。ログインできない場合は、担当コーチまでご連絡ください。</p>
+          </li>
+          <li>
+            <div class="g-title">お申し込み・ご契約・解約</div>
+            <p>お申し込み、ご契約、解約のご相談は、LINE公式アカウントからお願いします。</p>
+          </li>
+          <li>
+            <div class="g-title">使い方のご質問</div>
+            <p>アプリの使い方に関するご質問も、LINEで受け付けています。</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="operator">運営： <b>BRAVE ATHLETICS</b></div>
+      <a class="toplink" href="/">トップページへ戻る →</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
